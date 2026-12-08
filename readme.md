@@ -1,4 +1,4 @@
-# Front End Web Development with Angular
+# Front End Development with Angular
 
 Hello and welcome to this Front End Web Development with Angular course!
 
